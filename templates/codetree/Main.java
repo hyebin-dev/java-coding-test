@@ -8,6 +8,9 @@
 // [Method]: 
 // [Attempts]: 
 // [Minutes]: 
+// [Trail]: 
+// [Chapter]: 
+// [Lesson]: 
 // [Key]: 
 // [Complexity]: Time O(?) / Space O(?)
 // [Pitfall]: 
